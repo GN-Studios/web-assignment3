@@ -19,7 +19,7 @@ export default function TicTacToe() {
   const currentPlayer: Player = xIsNext ? "X" : "O";
 
   const handleClick = (idx: number) => {
-    if (winner || board[idx] !== null) return; // ignore if finished or occupied
+    if (winner || board[idx] !== null) return;
     const next: Board = [...board];
     next[idx] = currentPlayer;
     setBoard(next);
@@ -88,8 +88,8 @@ export default function TicTacToe() {
                         cell === "X"
                           ? "/cross.png"
                           : cell === "O"
-                          ? "/nought.png"
-                          : ""
+                            ? "/nought.png"
+                            : ""
                       }`}
                       height={"100%"}
                       width={"100%"}
